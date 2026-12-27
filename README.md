@@ -1,10 +1,5 @@
 - 👋 Hi, I’m Rishabh Soni
-- 👀 I’m interested in Fullstack dev role
-- 🌱 I have knowledge of C, C++, Python, Html, Css, Js, ReactJs and SQL.
-- 💞️ I’m looking to collaborate on Projects of MERN Stack.
+- 👀 I’m interested in Java Developer / Backend roles
+- 🌱 Skilled in Java, Spring Boot, SQL, Python, and frontend basics (HTML, CSS, JavaScript, React)
+- 💞️ I’m looking to collaborate on Spring Boot, REST API, and full-stack projects
 - 📫 Reach me at battuk.me@gmail.com
-
-<!---
-riso-gg/riso-gg is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
